@@ -1,8 +1,8 @@
-"""Detector ensemble: weighted box fusion (WBF, Solovyev et al.) of several YOLO models' predictions.
+"""Detector ensemble: weighted box fusion (WBF, Solovyev et al.) of predictions from the YOLO and RF-DETR models.
 
 Boxes of the same class from all models are clustered (IoU > iou_thr with the cluster's fused box); the fused box
 is the confidence-weighted mean of its members and the fused confidence is sum(conf) / n_models, so a defect
-found by only one of seven models gets a low score.
+found by only one model gets a lower fused score.
 """
 from __future__ import annotations
 

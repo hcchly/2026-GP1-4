@@ -36,8 +36,8 @@ def crop_defect(img: Image.Image, box_xyxy: tuple[float, float, float, float],
                 expand: float = EXPAND, size: int | None = CROP_SIZE) -> Image.Image:
     """Crop one defect from an RGB PIL image (pixel xyxy box). Returns an RGB crop.
 
-    The crop is resized (aspect ratio NOT preserved, as specified: "resized to 224 x 224") when
-    `size` is given; pass size=None to keep the native resolution (used when caching crops so
+    When `size` is given, the crop is resized to a square (224 × 224 pixels by default) without
+    preserving its aspect ratio; pass size=None to keep the native resolution (used when caching crops so
     augmentation can operate before the final resize).
     """
     W, H = img.size
