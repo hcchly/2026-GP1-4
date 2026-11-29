@@ -54,4 +54,4 @@ python data/scripts/05_build_datasets.py          # data/yolo  (detector) + data
 python data/scripts/12_build_yolo_subclasses.py   # data/yolo3 (RF-DETR: Surface Damage as Low–Medium / High)
 ```
 
-Regenerating the split report requires the authorized annotation change log separately. The saved split report is included.
+See the [split report](splits/split_report.json) and the [annotation change log](annotations/change_log.csv).
