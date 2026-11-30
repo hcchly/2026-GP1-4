@@ -11,9 +11,8 @@ import '../models/report_location.dart';
 
 /// Reads and saves the signed-in citizen’s reports.
 ///
-/// A new report always starts with reportStatus `pending` and analysisStatus
-/// `processing`. issueClass and severity stay null until the computer vision
-/// result is stored (Release 2).
+/// New reports start with reportStatus `pending` and analysisStatus `processing`.
+/// The Analysis Function sets issueClass and severity when it detects a defect.
 class ReportService {
   ReportService({FirebaseFirestore? firestore, FirebaseAuth? auth})
     : _firestore = firestore ?? FirebaseFirestore.instance,
