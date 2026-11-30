@@ -1,0 +1,20 @@
+{
+  "model_version": "v2",
+  "device": "cuda",
+  "photos_timed": 20,
+  "split": "val",
+  "seconds_per_photo": {
+    "mean": 0.6271465850004461,
+    "median": 0.6427806000574492,
+    "min": 0.4683405999094248,
+    "max": 0.7616746999556199
+  },
+  "defects_per_photo_mean": 3,
+  "model_load_seconds": 4.620507600018755,
+  "memory_mb": {
+    "process_before_load": 459.453125,
+    "after_loading_models": 1254.05078125,
+    "peak_during_inference": 2097.859375
+  },
+  "photo_size_px": "original photos (typically 4032 x 3024), as sent by the app"
+}

@@ -13,7 +13,7 @@ Model configurations and thresholds were selected using the validation set. The 
 | Detection mAP@0.5 | 0.446 | 0.375 |
 | Severity macro-F1 on labelled defects | 0.788 | 0.761 |
 
-On the test split, the full pipeline flagged 63 of 71 photos with a labelled defect and 7 of 32 photos without one. See the [validation results](https://github.com/halaalduh/FINAL-MODEL-KHOTA/blob/9a075a34d7c24665854813e73aaa8cd08569082a/results/val_metrics_v2.json) and [test results](https://github.com/halaalduh/FINAL-MODEL-KHOTA/blob/9a075a34d7c24665854813e73aaa8cd08569082a/results/test_metrics_v2.json).
+On the test split, the full pipeline flagged 63 of 71 photos with a labelled defect and 7 of 32 photos without one. The [results index](results/README.md) links Tables 16–20 and the validation run comparisons in Appendix F to the saved files.
 
 ## Run locally
 

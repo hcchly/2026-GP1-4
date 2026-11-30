@@ -24,4 +24,4 @@ An automated test checks that the backend reads detections for both defect types
 
 AP@0.5 is average precision at an IoU threshold of 0.5, reported as a percentage. Curb ramp detection scored 44 percentage points higher than surface damage detection.
 
-The [defect detection report](../README.md#test-results) lists these scores under Model 1.
+These scores are reported in the Release 1 report (Table 16, v1 column).

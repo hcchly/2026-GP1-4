@@ -26,7 +26,8 @@ def peak_mb(p: psutil.Process) -> float:
     if hasattr(m, "peak_wset"):
         return m.peak_wset / 2**20
     import resource
-    return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024
+    peak_rss = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    return peak_rss / 2**20 if sys.platform == "darwin" else peak_rss / 1024
 
 
 def main():
