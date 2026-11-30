@@ -6,6 +6,8 @@ Khota v2 detects surface damage and curb ramp issues in sidewalk photos. For eac
 
 The model was evaluated on the Riyadh dataset, split by location.
 
+Model configurations and thresholds were selected using the validation set. The test set was evaluated at multiple development milestones, limiting the independence of the reported test results. The results below correspond to the original saved evaluation of v2.
+
 | Metric | Validation (104 photos) | Test (103 photos) |
 | --- | ---: | ---: |
 | Detection mAP@0.5 | 0.446 | 0.375 |
