@@ -120,7 +120,18 @@ AUTHORS         Team members and supervisor
 
 - Git tags: `sprint-1` and `sprint-2`
 - Sprint documents: `docs/`
+## Generative AI Assistance Disclosure
 
+Generative AI tools were used to assist with selected code, design, language editing, and documentation tasks, as declared in the Generative AI Use Disclosure of the Khota Release 1 report. The team defined the requirements and specifications, provided instructions and prompts, reviewed and revised AI-assisted outputs, and performed the final implementation, testing, and evaluation.
+
+| Tool and version | Files or components affected | Type of assistance |
+|---|---|---|
+| ChatGPT (GPT-6) | Selected Flutter report-submission and location components in `lib/screens/reports/` and `lib/services/`; design and documentation corresponding to Chapter 1 and Sections 4.4.1, 4.5, and 4.6 of the report | Language refinement, design suggestions, and coding assistance. |
+| Claude (Opus 5.5) | `lib/screens/`, `lib/services/`, `lib/models/`, `lib/theme/`, `lib/utils/`, selected files in `lib/widgets/`, `test/`, `functions-analysis/`, `functions-map/map_report.js`, `firestore.rules`, and `storage.rules` | Code drafting, debugging, and test development. |
+| Claude (Opus 5.5) | `README.md`, `docs/`, and annotation-review documentation corresponding to Sections 4.4.3, 4.6, and 5.1 | Technical documentation, code review, and label-review assistance. |
+| Claude (Fable 5.2) | Report documentation corresponding to Chapters 1 and 4 | Language editing and proofreading. |
+
+All AI-assisted suggestions were reviewed and revised by the team. The team remains responsible for the final implementation, documentation, experimental procedures, and reported results.
 ## Repository
 
 https://github.com/hcchly/2026-GP1-4
