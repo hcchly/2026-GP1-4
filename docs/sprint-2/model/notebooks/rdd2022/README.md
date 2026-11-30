@@ -14,3 +14,5 @@ python evaluate.py /path/to/rdd2022-dataset
 ## Separate India test
 
 A different checkpoint was evaluated on **500 test images**. Precision was **45.16%** and recall was **15.79%** at confidence 0.26, with **mAP@0.5 14.65%**. See the [results](india_test_results.json) and [protocol](india_test_protocol.json). The India test data and checkpoint are outside this folder.
+
+The India results record PyTorch `2.8.0`, while the protocol records `2.11.0+cpu`. The exact PyTorch version used for that run is unconfirmed.

@@ -21,8 +21,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 class _FakeProfile implements ProfileService {
   static const user = AppUser(
     uid: 'u1',
-    fullName: 'ريم الشلوي',
-    email: 'reem@example.com',
+    fullName: 'مستخدم تجريبي',
+    email: 'demo@example.com',
   );
 
   @override

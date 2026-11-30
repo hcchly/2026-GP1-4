@@ -16,5 +16,5 @@
 - Annotation protocol for sidewalk images
 - First Riyadh image batch collected, screened and annotated
 - Initial PIQS formulation
-- Initial YOLOv8 baseline trained on RDD2022
+- Initial YOLOv8 feasibility experiment on RDD2022 road damage
 - Candidate severity rubric piloted and refined

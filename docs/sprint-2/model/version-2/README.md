@@ -13,7 +13,7 @@ Model configurations and thresholds were selected using the validation set. The 
 | Detection mAP@0.5 | 0.446 | 0.375 |
 | Severity macro-F1 on labelled defects | 0.788 | 0.761 |
 
-On the test split, the full pipeline flagged 63 of 71 photos with a labelled defect and 7 of 32 photos without one. The [results index](results/README.md) links Tables 16–20 and the validation run comparisons in Appendix F to the saved files.
+On the test split, the full pipeline flagged 63 of 71 photos with a labelled defect and 7 of 32 photos without one. The [results index](results/README.md) maps Tables 16–20 and Appendix Tables F.1–F.2 to the saved files. Tables F.3–F.5 are documented in the Release 1 technical report.
 
 ## Run locally
 
@@ -25,3 +25,5 @@ python inference/predict.py /path/to/photo.jpg
 ```
 
 The command prints the detections and severity ratings as JSON.
+
+To run the API locally, start it from `version-2/` with `python -m uvicorn khota.api:app --app-dir inference`. Open `http://127.0.0.1:8000/docs` to try the image endpoints, or use `GET /health` to check that the model loaded.

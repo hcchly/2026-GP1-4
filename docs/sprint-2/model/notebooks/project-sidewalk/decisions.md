@@ -6,7 +6,7 @@
 4. **Preprocessing implementation.** Each image is decoded and resized once and kept in memory as uint8. Random horizontal flips (p = 0.5, train only) and ImageNet normalization are applied to each batch on the device. This gives the same result as torchvision `Resize → RandomHorizontalFlip → ToTensor → Normalize`, but runs faster.
 5. **Pretrained weights.** torchvision `ResNet18_Weights.IMAGENET1K_V1`. The final FC layer is replaced with a new 2-output linear layer, and the whole network is fine-tuned.
 6. **Optimizer settings.** AdamW uses the PyTorch default weight_decay of 0.01 and default betas. There is no LR scheduler, no class weighting, no early stopping (all 15 epochs run) and no gradient clipping. The loss is plain cross-entropy.
-7. **Checkpoint selection.** The checkpoint is the epoch with the highest validation accuracy. On a tie the earlier epoch is kept (strict `>`). Validation metrics in results.json are computed again from that checkpoint after training. The test split is predicted only once, after selection.
+7. **Checkpoint selection.** The checkpoint is the epoch with the highest validation accuracy. On a tie the earlier epoch is kept (strict `>`). Validation metrics in results.json are computed again from that checkpoint after training. Each Project Sidewalk training run then evaluates that checkpoint on its test split once.
 8. **Metrics.** Scikit-learn, with `zero_division=0`. This matters for the baseline, where "no damage" is never predicted, so its precision is 0. Confusion matrices have rows = true and columns = predicted, in the order [damage, no damage].
 9. **Reproducibility.** Seed 42 is set for Python, NumPy, PyTorch, data shuffling and random flips.
 10. **Environment.** Python 3.9.6 was used for training.

@@ -86,7 +86,7 @@ The `syncKhotaMapReport` function copies each report's location, issue class, se
 
 ### AI model
 
-The model service is in `docs/sprint-2/model/version-2/`. From that folder:
+Use Python 3.11 and install PyTorch 2.6.0 and torchvision 0.21.0 using the CPU or CUDA instructions in the [inference requirements](docs/sprint-2/model/version-2/inference/requirements.txt). From `docs/sprint-2/model/version-2/`, run:
 
 ```bash
 git lfs pull
@@ -130,6 +130,7 @@ Generative AI tools were used to assist with selected code, design, language edi
 | Claude (Opus 5.5) | `lib/screens/`, `lib/services/`, `lib/models/`, `lib/theme/`, `lib/utils/`, selected files in `lib/widgets/`, `test/`, `functions-analysis/`, `functions-map/map_report.js`, `firestore.rules`, and `storage.rules` | Code drafting, debugging, and test development. |
 | Claude (Opus 5.5) | `README.md`, `docs/`, and annotation-review documentation corresponding to Sections 4.4.3, 4.6, and 5.1 | Technical documentation, code review, and label-review assistance. |
 | Claude (Fable 5.2) | Report documentation corresponding to Chapters 1 and 4 | Language editing and proofreading. |
+| OpenAI Codex | GP1 release documentation, privacy review and test-file maintenance | Assisted with documentation corrections, verification against saved results, and cleanup of test fixtures. |
 
 All AI-assisted suggestions were reviewed and revised by the team. The team remains responsible for the final implementation, documentation, experimental procedures, and reported results.
 ## Repository

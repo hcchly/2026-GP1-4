@@ -23,7 +23,7 @@ High-severity boxes in brackets. The same counts are in `splits/split_report.jso
 
 ## Labels used by each packaged model
 
-Every v2 result is scored on the final labels (`annotations/boxes_final.csv`). The table below describes the annotation revision used for each packaged model. Checkpoints were chosen on the validation photos of the same version.
+The reported evaluation of the packaged v2 pipeline uses the final labels (`annotations/boxes_final.csv`). The table below lists the training labels for each component. Checkpoints were selected on the corresponding validation labels.
 
 | packaged model | trained on | training boxes (train split, 482 photos) |
 |---|---|---|
@@ -36,7 +36,7 @@ Retraining from this repository uses the final labels.
 
 ## 1. Photos
 
-Export these three dataset versions from Roboflow in **YOLO26** format and unzip each export into its folder:
+The original Riyadh photos and the crops derived from them are restricted to the project team. For an authorized local run, export these three dataset versions from Roboflow in **YOLO26** format and unzip them in a private training workspace:
 
 | folder | Roboflow project | version |
 |---|---|---|
@@ -48,6 +48,8 @@ Each folder then holds `data.yaml` and `train/images/*.jpg`; the file names in `
 ones of these versions. Only the photos are taken from the exports; the labels come from `annotations/boxes_final.csv`.
 
 ## 2. Build the datasets
+
+Run these commands from the `version-2/training/` directory of the private workspace.
 
 ```bash
 python data/scripts/05_build_datasets.py          # data/yolo  (detector) + data/crops (severity crops)

@@ -41,12 +41,12 @@ class MockAuthService implements AuthService {
   static final MockAuthService instance = MockAuthService._();
 
   final Map<String, ({String password, AppUser user})> _accounts = {
-    'test@khota.sa': (
+    'demo@example.com': (
       password: '12345678',
       user: const AppUser(
         uid: 'demo-user',
-        fullName: 'محمد عبدالله الشمري',
-        email: 'test@khota.sa',
+        fullName: 'مستخدم تجريبي',
+        email: 'demo@example.com',
       ),
     ),
   };

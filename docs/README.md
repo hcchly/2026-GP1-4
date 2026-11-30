@@ -1,7 +1,6 @@
 # Project Documents
 
-Documents for each sprint of the Khota graduation project. The code at the
-end of each sprint is marked with a Git tag.
+Documents for each sprint of the Khota graduation project. The Sprint 1 and Sprint 2 tags identify code snapshots taken during those sprints. The release documentation and model artifacts are available on the main branch.
 
 | Sprint | Dates | Folder | Code snapshot |
 |---|---|---|---|
