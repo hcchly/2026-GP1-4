@@ -10,7 +10,7 @@ const { predict } = require('./api_client');
 initializeApp();
 const db = getFirestore();
 
-// Base URL of the AI Inference Service, e.g. https://xxxx.ngrok-free.app
+// Base URL of the AI Inference Service on Google Cloud Run.
 // Set in functions-analysis/.env as KHOTA_API_URL.
 const apiUrl = defineString('KHOTA_API_URL');
 
